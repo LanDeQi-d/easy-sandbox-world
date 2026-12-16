@@ -1,2 +1,11 @@
-# easy-sandbox-world
-easy Sandbox World 签名游戏版本与 JSON 模组发行库
+# easy Sandbox World 0.7.0 · 首个公开版本
+
+这是当前开发版本的首次公开发行，不代表已达到 Minecraft 或 GTA 的完整系统规模。支持原创方块沙盒、生存/创造/硬核模式、开档规则、教程、载具、基础生活、用户自定义角色外观与直连联机。
+
+请先从 easy 官网下载 easy Sandbox Launcher，然后在“游戏下载”中下载本版本。此仓库的 `.game.json` 是带 Ed25519 签名的游戏版本包，不是可以双击运行的安装包。启动器校验签名与每个文件的 SHA-256 后安装。
+
+`mods.catalog.json` 和四个 `.mod.json` 为本游戏 JSON 数据模组，包含 100 把现实枪械型号、100 辆现实车型的目录扩展，以及配色/配方示例；不是 MC 的 JAR 模组。
+
+存档保存在本机应用数据目录。联机需要可达网络和房主设备保持运行；不是云服务器。游戏仍是早期版本，建议先体验教程并备份存档。所有模型为原创方块/程序建模，不是现实载具的精密授权模型。
+
+官网：https://landeqi-d.github.io/easyAPI/sandbox.html

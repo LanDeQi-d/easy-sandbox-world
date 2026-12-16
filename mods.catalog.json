@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "mods": [
+    {
+      "id": "recycle-workshop",
+      "name": "回收工坊",
+      "version": "1.0.0",
+      "minGame": "0.7.0",
+      "description": "添加电路零件和工作台回收配方。需要铜锭与零件。",
+      "size": 535,
+      "sha256": "211bfeaf2831b37c89535b4458a9c27dad0d6734ea52a09cdaa00abaa070991a",
+      "url": "https://github.com/LanDeQi-d/easy-sandbox-world/releases/download/v0.7.0/recycle-workshop.mod.json"
+    },
+    {
+      "id": "warm-wood",
+      "name": "暖色木作",
+      "version": "1.0.0",
+      "minGame": "0.7.0",
+      "description": "把原木、木板和工作台改为暖棕配色，物理与存档方块标识保持不变。",
+      "size": 372,
+      "sha256": "3443056325a465e5fc02f20460051b5673f26583cfe84cdfe7cfdeb9a9550b01",
+      "url": "https://github.com/LanDeQi-d/easy-sandbox-world/releases/download/v0.7.0/warm-wood.mod.json"
+    },
+    {
+      "id": "real-firearms-100",
+      "name": "现实枪械 · 100 型号",
+      "version": "1.0.0",
+      "minGame": "0.7.0",
+      "description": "启用后枪械总数为 100：9 个基础编号替换为现实型号，新增 91 把。可制作、购买、装备、射击和保存；数值为游戏平衡，外观为分类程序化模型。",
+      "size": 27505,
+      "sha256": "081694bbaf5dc89596d4c73d39bf9412a916a2740ec9902b4089130d8972641c",
+      "url": "https://github.com/LanDeQi-d/easy-sandbox-world/releases/download/v0.7.0/real-firearms-100.mod.json"
+    },
+    {
+      "id": "real-cars-100",
+      "name": "现实车辆 · 100 车型",
+      "version": "1.0.0",
+      "minGame": "0.7.0",
+      "description": "启用后汽车总数为 100：8 个基础编号替换为现实车型，新增 92 辆。可制造、购买、加油、驾驶和保存；数值为游戏平衡，外观为分类程序化模型，飞机不计入汽车数量。",
+      "size": 25828,
+      "sha256": "669dbdcc8d1b20e398e6961cdc6bfee6554eee7bb2b20f3569817c6cb2fd5658",
+      "url": "https://github.com/LanDeQi-d/easy-sandbox-world/releases/download/v0.7.0/real-cars-100.mod.json"
+    }
+  ]
+}
